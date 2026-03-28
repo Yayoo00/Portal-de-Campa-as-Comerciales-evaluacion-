@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PortalCampañas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+840b9c6e9fdcf74679c1b4977ca19676dd3365ca")]
 [assembly: System.Reflection.AssemblyProductAttribute("PortalCampañas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PortalCampañas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

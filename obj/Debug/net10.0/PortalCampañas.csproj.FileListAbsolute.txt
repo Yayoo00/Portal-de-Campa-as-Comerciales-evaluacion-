@@ -21,7 +21,6 @@ C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\rjsmcshtml.dswa.cache
 C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\scopedcss\bundle\PortalCampañas.styles.css
 C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\scopedcss\projectbundle\PortalCampañas.bundle.scp.css
-C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\compressed\svjikqvvu0-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\compressed\qc1wydsmlf-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\compressed\flar2o9xb2-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\compressed\nr2hva13ab-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -95,3 +94,5 @@ C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\refint\PortalCampaña
 C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\PortalCampañas.pdb
 C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\PortalCampañas.genruntimeconfig.cache
 C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\ref\PortalCampañas.dll
+C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\PortalCampañas.sourcelink.json
+C:\Users\Admin\Proyectos\PortalCampañas\obj\Debug\net10.0\compressed\svjikqvvu0-{0}-y1gs73j7cg-y1gs73j7cg.gz

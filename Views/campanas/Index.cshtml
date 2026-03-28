@@ -1,0 +1,48 @@
+@model List<PortalCampañas.Models.Campana>
+
+<h2 class="mb-4">Listado de Campañas</h2>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <form method="get" class="row g-3 align-items-end">
+            <div class="col-md-4">
+                <label class="form-label">Categoría</label>
+                <select class="form-select" name="categoria">
+                    <option value="">Todas</option>
+                    <option>Electro</option>
+                    <option>Hogar</option>
+                    <option>Moda</option>
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label class="form-label">Estado</label>
+                <select class="form-select" name="estado">
+                    <option value="">Todos</option>
+                    <option>Vigente</option>
+                    <option>Próxima</option>
+                    <option>Finalizada</option>
+                </select>
+            </div>
+            <div class="col-md-4 text-end">
+                <button type="submit" class="btn btn-primary">Filtrar</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    @foreach (var c in Model)
+    {
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">@c.Nombre</h5>
+                    <p class="card-text mb-1"><strong>Categoría:</strong> @c.Categoria</p>
+                    <p class="card-text mb-1"><strong>Estado:</strong> @c.Estado</p>
+                    <p class="card-text mb-1"><strong>Canal:</strong> @c.Canal</p>
+                    <p class="card-text mb-3"><strong>Descuento:</strong> @(c.DescuentoPct)%</p>
+                    <a class="btn btn-sm btn-outline-primary" asp-controller="Campanas" asp-action="Detalle" asp-route-id="@c.Id">Ver detalle</a>
+                </div>
+            </div>
+        </div>
+    }
